@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agan's Tool · 直播素材同步</title>
+<link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+<link rel="stylesheet" href="/static/style.css?v=__ASSET_VER__">
+</head>
+<body data-view="project">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-main">
+      <div class="brand"><img class="logo" src="/static/logo.svg" alt="Agan's Tool"> Agan's Tool</div>
+      <nav class="topnav" id="topnav">
+        <button type="button" class="nav-item active" data-view="project">项目管理</button>
+        <button type="button" class="nav-item" data-view="triggers">触发器助手</button>
+        <button type="button" class="nav-item" data-view="monitor">直播监控</button>
+        <button type="button" class="nav-item" data-view="sd">Stream Deck</button>
+        <button type="button" class="nav-item" data-view="model">模型设置</button>
+      </nav>
+      <div class="path-row" id="path-row" title="导入工程：粘贴/拖入项目文件夹路径，回车或点「扫描」">
+        <div class="path-left">
+          <input type="text" id="path-input" placeholder="拖入项目文件夹，或粘贴路径…">
+        </div>
+        <div class="path-buttons">
+          <button type="button" id="btn-path-scan" class="btn ghost" title="扫描此路径（导入工程）">扫描</button>
+          <button type="button" id="btn-browse" class="btn ghost" title="浏览并选择项目文件夹">浏览</button>
+        </div>
+        <span id="scan-summary" class="summary-inline hidden"></span>
+      </div>
+      <div class="live-status" id="live-status">
+        <span class="live-item" id="li-streaming" title="推流状态">
+          <span class="dot" id="st-streaming-dot"></span><span class="value" id="st-streaming">未推流</span><span class="live-extra" id="st-fps"></span>
+        </span>
+        <span class="live-item" id="li-recording" title="录制状态"><span class="dot" id="st-recording-dot"></span><span class="value" id="st-recording">未录制</span></span>
+        <span class="live-item" id="li-external" title="外部输出 External"><span class="dot" id="st-external-dot"></span><span class="value" id="st-external">外部输出</span></span>
+        <span class="live-item" id="li-multicorder" title="多路录制 MultiCorder"><span class="dot" id="st-multicorder-dot"></span><span class="value" id="st-multicorder">多路录制</span></span>
+        <span class="live-item" id="li-fullscreen" title="全屏输出"><span class="dot" id="st-fullscreen-dot"></span><span class="value" id="st-fullscreen">全屏输出</span></span>
+        <span class="live-item meta" id="li-format" title="输出规格"><span class="value" id="st-format">—</span></span>
+        <span class="live-item meta" id="li-version" title="vMix 版本"><span class="value" id="st-version">v—</span></span>
+      </div>
+      <span class="conn-dot" id="vmix-dot" title="检测 Vmix 中…"></span>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <main class="layout">
+    <div class="view" id="view-project">
+      <div class="project-main">
+        <!-- 上排：本地素材（蓝） / Vmix 源（红） / 音频（绿）三窗并列同高 -->
+        <div class="compare-row">
+          <section class="card local-card">
+            <div class="card-head">
+              <h2><span class="sec-icon ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>本地素材</h2>
+              <button type="button" id="btn-sync-all" class="btn ghost small" disabled>全部同步到Vmix</button>
+            </div>
+            <p class="hint">每项可单独同步到 Vmix 或从中删除；已同步的项可删除后重新同步来替换。</p>
+            <div id="material-list" class="material-list">
+              <div class="empty">等待扫描…</div>
+            </div>
+          </section>
+
+          <section class="card vmix-card">
+            <div class="card-head">
+              <h2><span class="sec-icon ic-red" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49M7.76 16.24a6 6 0 0 1 0-8.49M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14"/></svg></span>Vmix 源</h2>
+              <button type="button" id="btn-refresh-vmix" class="btn ghost small">刷新源列表</button>
+            </div>
+            <p class="hint">Vmix 中当前的全部源。勾选要上 Stream Deck 的源，或点删除直接移除。</p>
+            <div id="vmix-source-list" class="vmix-source-list">
+              <div class="empty">检测 Vmix 中…</div>
+            </div>
+            <div class="vmix-legend">
+              <label><input type="checkbox" id="chk-select-all"> 全选</label>
+              <span id="vmix-source-count">0 个源</span>
+            </div>
+          </section>
+
+          <section class="card audio-card">
+            <div class="card-head">
+              <h2><span class="sec-icon ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span>音频 · 混音</h2>
+              <span id="audio-count" class="summary-inline">读取中…</span>
+            </div>
+            <div id="audio-buses" class="audio-buses"></div>
+            <div id="audio-list" class="audio-list">
+              <div class="empty">读取 vMix 音频中…</div>
+            </div>
+          </section>
+        </div>
+
+        <!-- 下排：左人名条（与本地素材同宽） + 右 Stream Deck（左缘对齐 Vmix 源、右缘与音频·混音齐平），等高 -->
+        <div class="bottom-row">
+          <!-- 下排左：人名条（动态数据源，与上方「本地素材」同宽）；右：Stream Deck（左右边缘与上方「Vmix 源」左缘、「音频·混音」右缘对齐） -->
+          <section class="card dynamic-card">
+            <div class="card-head">
+              <h2><span class="sec-icon ic-teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></span>动态数据源</h2>
+            </div>
+            <div class="csv-paste">
+              <label for="csv-source-select">目标人名条源</label>
+              <select id="csv-source-select" class="csv-select"></select>
+              <label for="csv-paste-input">粘贴人名文本（AI 自动提取 姓名 / 职称 / 单位，支持表格多列、逗号分隔或自由文本）</label>
+              <div class="csv-input-wrap">
+                <textarea id="csv-paste-input" rows="2" placeholder="陈立群  主任医师,某某市人民医院&#10;或整段粘贴：陈立群 男 主任医师 心血管内科 某某市人民医院"></textarea>
+                <button type="button" id="btn-csv-voice" class="csv-voice-btn" title="语音输入：点击开始/停止；长按 Alt 说话松开结束；Ctrl+D 切换" aria-label="语音输入">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                    <path d="M5 11a7 7 0 0 0 14 0"></path>
+                    <line x1="12" y1="18" x2="12" y2="22"></line>
+                    <line x1="8" y1="22" x2="16" y2="22"></line>
+                  </svg>
+                </button>
+              </div>
+              <div class="row-actions">
+                <button type="button" id="btn-csv-fill" class="btn primary">AI 识别并写入 CSV</button>
+                <div id="csv-fill-result" class="csv-fill-result"></div>
+              </div>
+            </div>
+            <div id="dynamic-list" class="empty">扫描后显示对应的人名条文件</div>
+          </section>
+
+          <section class="card sd-frame">
+            <div class="card-head">
+              <h2><span class="sec-icon ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/></svg></span>Stream Deck <span id="sd-count" class="badge">已选 0 个</span></h2>
+            </div>
+            <p class="hint">只把上面勾选的源同步到 Stream Deck。按钮动作（切输出 / 预切）请在顶栏「Stream Deck」菜单配置。</p>
+            <div id="sd-target" class="sd-target">检测 Stream Deck 中…</div>
+            <div class="row-actions">
+              <button type="button" id="btn-sd-preview" class="btn ghost">生成预览</button>
+              <button type="button" id="btn-download-sd" class="btn ghost" disabled>下载 JSON 配置</button>
+              <button type="button" id="btn-sd-sync" class="btn primary" disabled style="margin-left:auto;width:auto;background:var(--green);border-color:var(--green)">同步到 Stream Deck（覆盖）</button>
+            </div>
+            <div id="sd-sync-result" class="sync-result hidden"></div>
+            <div id="sd-preview" class="sd-preview hidden"></div>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="view hidden" id="view-triggers">
+      <section class="card page-card tg-page">
+        <div class="card-head">
+          <h2><span class="sec-icon ic-purple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h8l-1 8 11-13h-8z"/></svg></span>触发器助手</h2>
+          <div class="mon-head-meta">
+            <span class="mon-head-note">只读 · 不写入 vMix · 不修改预设</span>
+            <span class="mon-chip" id="tg-updated">等待数据…</span>
+          </div>
+        </div>
+        <p class="hint">左侧列出当前工程的 vMix 源（点名称可写入描述）；中间 ① 描述效果、② 生成设置方法并加入清单；右侧 ③ 待部署清单攒多套方案，底部一键部署执行。函数清单在下方全宽，按分类展开查看。</p>
+        <div class="tg-layout">
+          <div class="tg-col tg-col-sources">
+            <section class="tg-card tg-src-card">
+              <div class="tg-card-head"><h3>vMix 源</h3><span class="mon-sub" id="tg-src-count">读取中…</span></div>
+              <div id="tg-src-list" class="tg-src-list"><div class="empty">读取中…</div></div>
+              <div class="tg-src-foot">
+                <span id="tg-src-legend"><i class="tg-src-pgm"></i>主输出　<i class="tg-src-pvw"></i>预览　<i class="tg-src-trg"></i>已配触发器</span>
+                <button type="button" id="btn-tg-refresh" class="btn ghost small">刷新</button>
+              </div>
+            </section>
+          </div>
+          <div class="tg-col tg-col-main">
+            <section class="tg-card">
+              <div class="tg-card-head"><h3>① 用自然语言描述效果</h3><span class="mon-sub">使用「模型设置」里已配置的大模型</span></div>
+              <textarea id="tg-text" class="tg-text" rows="4" placeholder="例如：包装01切入主画面 1 秒后自动把人名条.gtzip 叠加到 Overlay 1，再过 5 秒自动撤掉"></textarea>
+              <div class="row-actions">
+                <button type="button" id="btn-tg-plan" class="btn primary" style="width:auto">AI 生成设置方法</button>
+                <span id="tg-plan-status" class="csv-fill-result"></span>
+              </div>
+            </section>
+            <section class="tg-card">
+              <div class="tg-card-head"><h3>② 生成的设置方法</h3><span class="mon-sub" id="tg-plan-sub">尚未生成</span></div>
+              <div id="tg-plan" class="tg-plan"><div class="empty">先在上方描述想要实现的效果，再点「AI 生成设置方法」。</div></div>
+            </section>
+          </div>
+          <div class="tg-col tg-col-side">
+            <section class="tg-card tg-cart-card">
+              <div class="tg-card-head">
+                <h3>③ 待部署清单</h3>
+                <span class="tg-head-right"><span class="mon-sub" id="tg-cart-count">0 项</span><button type="button" id="btn-tg-help" class="tg-help" title="注意事项与部署详情">?</button></span>
+              </div>
+              <div id="tg-cart-list" class="tg-cart-list"><div class="empty">在 ② 生成方案后点「＋ 加入待部署清单」，可攒多套一起部署。</div></div>
+              <div class="tg-cart-foot">
+                <button type="button" id="btn-tg-cart-clear" class="btn ghost small">清空</button>
+                <span id="tg-deploy-msg" class="csv-fill-result tg-deploy-msg"></span>
+                <div class="tg-deploy-mini">
+                  <button type="button" id="btn-tg-restore" class="btn ghost small" title="回到载入副本之前 vMix 打开的那份预设">回到载入前</button>
+                  <button type="button" id="btn-tg-copy" class="btn primary small">部署执行</button>
+                </div>
+              </div>
+              <div class="tg-wipe-bar">
+                <span>覆盖方式</span>
+                <select id="tg-wipe-mode" class="tg-wipe-select" title="部署时如何接管已有触发器">
+                  <option value="by_input">按源整批覆盖</option>
+                  <option value="all">全工程清空覆盖</option>
+                </select>
+                <button type="button" id="btn-tg-scope" class="btn ghost small" title="选择要接管的 vMix 源">选择源</button>
+              </div>
+              <div id="tg-wipe-scope" class="tg-wipe-scope hidden">
+                <div class="tg-wipe-scope-note">勾选本次要整批接管的源；未勾选的源不动。不勾选时默认取方案中挂载的源。</div>
+                <div id="tg-wipe-scope-list" class="tg-wipe-scope-list"></div>
+              </div>
+              <div id="tg-wipe-confirm" class="tg-wipe-confirm hidden"></div>
+              <div class="tg-deployed-box" id="tg-deployed-box">
+                <div class="tg-deployed-head">
+                  <button type="button" id="btn-tg-deployed-toggle" class="tg-deployed-title">当前已部署 <span class="mon-sub" id="tg-deployed-count">读取中…</span></button>
+                  <div class="tg-audit-tools" role="group" aria-label="工程校对">
+                    <button type="button" id="btn-tg-audit" class="tg-tool-btn" title="先备份并保存当前工程，再回读校验并给出具体改法"><span class="tg-tool-ico" aria-hidden="true">✓</span><span class="tg-tool-txt">校对</span></button>
+                    <button type="button" id="btn-tg-audit-ai" class="tg-tool-btn is-ai" title="先保存当前工程，再只读解释冲突、给具体修改建议"><span class="tg-tool-ico" aria-hidden="true">✦</span><span class="tg-tool-txt">AI 复核</span></button>
+                  </div>
+                </div>
+                <div id="tg-deployed-summary" class="tg-deployed-summary"></div>
+                <div id="tg-deployed-list" class="tg-deployed-list"><div class="empty">读取中…</div></div>
+                <div id="tg-audit-issues" class="tg-audit-issues"></div>
+                <div id="tg-audit-fix" class="tg-audit-fix"></div>
+                <div id="tg-audit-ai-box" class="tg-audit-ai-box hidden"></div>
+              </div>
+              <div id="tg-deploy-help" class="tg-deploy-help hidden">
+                <div class="tg-deploy-warn">⚠️ 一键到底：点「部署执行」会先备份原预设 → 按选定覆盖方式把清单写进一份副本 → 立刻让 vMix 重开工程并载入。载入会重置当前画面、播放位置、叠加与音频状态，之后 vMix 保存的是副本；只在开播前或彩排时点。录制/推流中后端会拒绝载入。</div>
+                <div class="tg-deploy-note2">写入规则：默认「按源整批覆盖」，接管源上的全部旧触发器（含早先工作台部署但台账未记录的条目）会先列给你确认，再清空后只写本次清单；未接管的源完全不动。按输入 Key / 编号对应源，列表视频换片改名也能正常部署；输入编号、Key、Stream Deck 按键都不用动。</div>
+                <div id="tg-deploy-detail" class="tg-deploy-detail"><div class="empty">还没有部署记录。</div></div>
+                <div id="tg-deploy-verify" class="tg-deploy-verify"></div>
+              </div>
+            </section>
+          </div>
+          <section class="tg-card tg-full" id="tg-fn-card">
+            <div class="tg-card-head"><h3>函数清单</h3><span class="mon-sub" id="tg-fn-count">—</span></div>
+            <input id="tg-fn-search" class="cfg-input tg-search" type="text" placeholder="搜索函数名 / 中文说明…">
+            <div id="tg-fns" class="tg-fns"><div class="empty">读取中…</div></div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <div class="view hidden" id="view-monitor">
+      <section class="card page-card monitor-page">
+        <div class="card-head mon-head">
+          <h2><span class="sec-icon ic-orange" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-7 5 14 2.5-7h4"/></svg></span>直播监控</h2>
+          <div class="mon-head-meta">
+            <span class="mon-head-note">只读 · 每 2 秒自动刷新</span>
+            <span class="mon-chip" id="mon-updated">等待数据…</span>
+          </div>
+        </div>
+        <div id="mon-alerts" class="mon-alerts hidden"></div>
+        <div id="mon-body" class="mon-grid"><div class="empty">读取监控数据中…</div></div>
+        <p class="mon-foot"><b>数据来源（全部只读）</b>：vMix 状态接口（8088）· 推流编码日志 streaming*.log · vMix 设置备份 current.config 与当前预设 .vmix · 本机性能计数器。不修改 vMix 设置，不影响推流。</p>
+      </section>
+    </div>
+
+    <div class="view hidden" id="view-sd">
+      <section class="card page-card sd-page">
+        <div class="card-head">
+          <h2><span class="sec-icon ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/></svg></span>Stream Deck 按钮配置</h2>
+          <span id="sd-cfg-target" class="summary-inline hidden"></span>
+        </div>
+        <p class="hint">配置勾选的 Vmix 源按下后的动作：切输出（PGM）或切预切（PVW）。</p>
+        <div class="sd-cfg-grid">
+          <div class="sd-cfg-block">
+            <h3>默认动作</h3>
+            <select id="sd-default-action" class="cfg-select">
+              <option value="cut">切输出画面（Cut → PGM）</option>
+              <option value="preview">切预切画面（PreviewInput → PVW）</option>
+            </select>
+            <p class="hint">新勾选且未单独设置的源沿用此默认动作。</p>
+            <div class="row-actions">
+              <button type="button" id="btn-sd-cfg-save" class="btn primary">保存配置</button>
+            </div>
+          </div>
+          <div class="sd-cfg-block">
+            <h3>逐源覆盖</h3>
+            <div id="sd-per-source" class="sd-per-source"><div class="empty">勾选 Vmix 源后在此单独配置</div></div>
+          </div>
+        </div>
+        <div class="row-actions page-foot">
+          <button type="button" id="btn-sd-cfg-sync" class="btn primary" style="width:auto;background:var(--green);border-color:var(--green)">按以上配置同步到 Stream Deck</button>
+          <span id="sd-cfg-result" class="csv-fill-result"></span>
+        </div>
+      </section>
+    </div>
+
+    <div class="view hidden" id="view-model">
+      <section class="card page-card model-page">
+        <div class="card-head">
+          <h2><span class="sec-icon ic-purple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>大模型设置</h2>
+          <span id="llm-status" class="summary-inline hidden"></span>
+        </div>
+        <p class="hint">接入 DeepSeek 等 OpenAI 兼容接口，用于测试大模型连通性。密钥仅保存在本机工具目录，不会写入项目文件夹。</p>
+        <div class="model-grid">
+          <div>
+            <label class="cfg-label" for="llm-base-url">API 地址（Base URL）</label>
+            <input id="llm-base-url" class="cfg-input" type="text" placeholder="https://api.deepseek.com/v1">
+            <label class="cfg-label" for="llm-api-key">API Key</label>
+            <input id="llm-api-key" class="cfg-input" type="password" placeholder="留空表示保持已保存的密钥不变">
+            <label class="cfg-label" for="llm-model">模型名称</label>
+            <input id="llm-model" class="cfg-input" type="text" placeholder="deepseek-chat">
+            <div class="row-actions">
+              <button type="button" id="btn-llm-save" class="btn primary" style="width:auto">保存配置</button>
+              <button type="button" id="btn-llm-test" class="btn ghost">测试连接</button>
+            </div>
+            <div id="llm-result" class="csv-fill-result"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<div id="browser-modal" class="modal hidden">
+  <div class="modal-box browser-box">
+    <div class="modal-head">
+      <div class="modal-title">
+        <span class="sec-icon ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+        <span>选择项目文件夹</span>
+      </div>
+      <button type="button" id="btn-close-browser" class="btn ghost">关闭</button>
+    </div>
+    <div class="browser-body">
+      <aside class="browser-side">
+        <div class="browser-side-title">快捷位置</div>
+        <div id="browser-quick" class="browser-side-list"></div>
+        <div class="browser-side-title">磁盘</div>
+        <div id="browser-drives" class="browser-side-list"></div>
+      </aside>
+      <section class="browser-main">
+        <div class="browser-bar">
+          <div class="modal-path" id="browser-path">本机磁盘</div>
+        </div>
+        <div class="browser-list" id="browser-list"></div>
+      </section>
+    </div>
+    <div class="modal-foot">
+      <span class="browser-foot-hint" id="browser-hint">选择一个磁盘或快捷位置</span>
+      <button type="button" id="btn-select-current" class="btn primary" disabled>选择当前文件夹</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js?v=__ASSET_VER__"></script>
+</body>
+</html>

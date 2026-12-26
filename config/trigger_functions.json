@@ -1,0 +1,3911 @@
+{
+ "source": "https://www.vmix.com/help26/ShortcutFunctionReference.html (vMix 26)",
+ "count": 488,
+ "functions": [
+  {
+   "name": "ActivatorRefresh",
+   "cat": "General",
+   "desc": "Refresh all activator device lights and controls",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "刷新所有激活器设备的灯光和控件"
+  },
+  {
+   "name": "CallManagerShowHide",
+   "cat": "General",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "通话 管理器 显示 隐藏"
+  },
+  {
+   "name": "KeyPress",
+   "cat": "General",
+   "desc": "Value = Key",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 按键"
+  },
+  {
+   "name": "SendKeys",
+   "cat": "General",
+   "desc": "Send keys to active window Value = Keys",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "向当前激活窗口发送按键 数值 = 按键"
+  },
+  {
+   "name": "SetDynamicValue1",
+   "cat": "General",
+   "desc": "Set Dynamic Value to use when specifying Dynamic1 as a shortcut value. Value = Value",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置当指定 Dynamic1 作为快捷方式数值时使用的动态值。数值 = 数值"
+  },
+  {
+   "name": "SetDynamicValue2",
+   "cat": "General",
+   "desc": "Set Dynamic Value to use when specifying Dynamic2 as a shortcut value. Value = Value",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置当指定 Dynamic2 作为快捷方式数值时使用的动态值。数值 = 数值"
+  },
+  {
+   "name": "SetDynamicValue3",
+   "cat": "General",
+   "desc": "Set Dynamic Value to use when specifying Dynamic3 as a shortcut value. Value = Value",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置当指定 Dynamic3 作为快捷方式数值时使用的动态值。数值 = 数值"
+  },
+  {
+   "name": "SetDynamicValue4",
+   "cat": "General",
+   "desc": "Set Dynamic Value to use when specifying Dynamic4 as a shortcut value. Value = Value",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置当指定 Dynamic4 作为快捷方式数值时使用的动态值。数值 = 数值"
+  },
+  {
+   "name": "Audio",
+   "cat": "Audio",
+   "desc": "Toggle Audio Mute On/Off",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "切换音频静音开/关"
+  },
+  {
+   "name": "AudioAuto",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "音频 自动"
+  },
+  {
+   "name": "AudioAutoOff",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "音频 自动 关"
+  },
+  {
+   "name": "AudioAutoOn",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "音频 自动 开"
+  },
+  {
+   "name": "AudioBus",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "AudioBusOff",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "AudioBusOn",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "AudioChannelMatrixApplyPreset",
+   "cat": "Audio",
+   "desc": "Apply preset to channel matrix Value = Preset Name",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "将预设应用到声道矩阵 数值 = 预设名称"
+  },
+  {
+   "name": "AudioMixerShowHide",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "音频 混音器 显示 隐藏"
+  },
+  {
+   "name": "AudioOff",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "音频 关"
+  },
+  {
+   "name": "AudioOn",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "音频 开"
+  },
+  {
+   "name": "AudioPluginOff",
+   "cat": "Audio",
+   "desc": "Turn off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "关闭音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "AudioPluginOn",
+   "cat": "Audio",
+   "desc": "Turn on Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "开启音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "AudioPluginOnOff",
+   "cat": "Audio",
+   "desc": "Toggle on/off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "切换音频插件开/关，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "AudioPluginShow",
+   "cat": "Audio",
+   "desc": "Show Audio Plugin Editor, starting from 1 Value = Plugin Number",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "显示音频插件编辑器，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusAAudio",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "总线 A 音频"
+  },
+  {
+   "name": "BusAAudioOff",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "总线 A 音频 关"
+  },
+  {
+   "name": "BusAAudioOn",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "总线 A 音频 开"
+  },
+  {
+   "name": "BusAAudioPluginOff",
+   "cat": "Audio",
+   "desc": "Turn off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "关闭音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusAAudioPluginOn",
+   "cat": "Audio",
+   "desc": "Turn on Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "开启音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusAAudioPluginOnOff",
+   "cat": "Audio",
+   "desc": "Toggle on/off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "切换音频插件开/关，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusAAudioPluginShow",
+   "cat": "Audio",
+   "desc": "Show Audio Plugin Editor, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "显示音频插件编辑器，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusBAudio",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "总线 B 音频"
+  },
+  {
+   "name": "BusBAudioOff",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "总线 B 音频 关"
+  },
+  {
+   "name": "BusBAudioOn",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "总线 B 音频 开"
+  },
+  {
+   "name": "BusBAudioPluginOff",
+   "cat": "Audio",
+   "desc": "Turn off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "关闭音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusBAudioPluginOn",
+   "cat": "Audio",
+   "desc": "Turn on Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "开启音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusBAudioPluginOnOff",
+   "cat": "Audio",
+   "desc": "Toggle on/off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "切换音频插件开/关，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusBAudioPluginShow",
+   "cat": "Audio",
+   "desc": "Show Audio Plugin Editor, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "显示音频插件编辑器，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "BusXAudio",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXAudioOff",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXAudioOn",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXAudioPluginOff",
+   "cat": "Audio",
+   "desc": "Turn off Audio Plugin, starting from 1 Value = Bus,PluginNumber",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "关闭音频插件，从 1 开始 数值 = 音频总线,插件编号"
+  },
+  {
+   "name": "BusXAudioPluginOn",
+   "cat": "Audio",
+   "desc": "Turn on Audio Plugin, starting from 1 Value = Bus,PluginNumber",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "开启音频插件，从 1 开始 数值 = 音频总线,插件编号"
+  },
+  {
+   "name": "BusXAudioPluginOnOff",
+   "cat": "Audio",
+   "desc": "Toggle on/off Audio Plugin, starting from 1 Value = Bus,PluginNumber",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "切换音频插件开/关，从 1 开始 数值 = 音频总线,插件编号"
+  },
+  {
+   "name": "BusXAudioPluginShow",
+   "cat": "Audio",
+   "desc": "Show Audio Plugin Editor, starting from 1 Value = Bus,PluginNumber",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "显示音频插件编辑器，从 1 开始 数值 = 音频总线,插件编号"
+  },
+  {
+   "name": "BusXSendToMaster",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXSendToMasterOff",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXSendToMasterOn",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXSolo",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXSoloOff",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "BusXSoloOn",
+   "cat": "Audio",
+   "desc": "M,A,B,C,D,E,F,G Value = Bus",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "M,A,B,C,D,E,F,G 数值 = 音频总线"
+  },
+  {
+   "name": "MasterAudio",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "主 音频"
+  },
+  {
+   "name": "MasterAudioOff",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "主 音频 关"
+  },
+  {
+   "name": "MasterAudioOn",
+   "cat": "Audio",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "主 音频 开"
+  },
+  {
+   "name": "MasterAudioPluginOff",
+   "cat": "Audio",
+   "desc": "Turn off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "关闭音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "MasterAudioPluginOn",
+   "cat": "Audio",
+   "desc": "Turn on Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "开启音频插件，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "MasterAudioPluginOnOff",
+   "cat": "Audio",
+   "desc": "Toggle on/off Audio Plugin, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "切换音频插件开/关，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "MasterAudioPluginShow",
+   "cat": "Audio",
+   "desc": "Show Audio Plugin Editor, starting from 1 Value = Plugin Number",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "显示音频插件编辑器，从 1 开始 数值 = 插件编号"
+  },
+  {
+   "name": "SetBalance",
+   "cat": "Audio",
+   "desc": "Value = Balance -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 平衡 -1-1"
+  },
+  {
+   "name": "SetBusAVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetBusBVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetBusCVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetBusDVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetBusEVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetBusFVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetBusGVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetGain",
+   "cat": "Audio",
+   "desc": "Value = Gain dB 0-24",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 增益 dB 0-24"
+  },
+  {
+   "name": "SetGainChannel1",
+   "cat": "Audio",
+   "desc": "Value = Gain dB 0-24",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 增益 dB 0-24"
+  },
+  {
+   "name": "SetGainChannel2",
+   "cat": "Audio",
+   "desc": "Value = Gain dB 0-24",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 增益 dB 0-24"
+  },
+  {
+   "name": "SetHeadphonesVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetMasterVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetVolume",
+   "cat": "Audio",
+   "desc": "Value = Volume 0-100",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 音量 0-100"
+  },
+  {
+   "name": "SetVolumeChannel1",
+   "cat": "Audio",
+   "desc": "When using SeparateMono on an Audio Input, this can be used to set channel volumes independently. Value = Volume 0-100",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "在音频输入上使用 SeparateMono 时，可用于独立设置声道音量。数值 = 音量 0-100"
+  },
+  {
+   "name": "SetVolumeChannel2",
+   "cat": "Audio",
+   "desc": "When using SeparateMono on an Audio Input, this can be used to set channel volumes independently. Value = Volume 0-100",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "在音频输入上使用 SeparateMono 时，可用于独立设置声道音量。数值 = 音量 0-100"
+  },
+  {
+   "name": "SetVolumeChannelMixer",
+   "cat": "Audio",
+   "desc": "Set Volume of an Input's sub channel (1 to 16) Value = Channel,Volume 0-100",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置输入的子声道（1 到 16）的音量 数值 = 声道,音量 0-100"
+  },
+  {
+   "name": "SetVolumeFade",
+   "cat": "Audio",
+   "desc": "Set volume gradually over x milliseconds. Value = Volume 0-100,Milliseconds",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "在 x 毫秒内逐渐设置音量。数值 = 音量 0-100,毫秒"
+  },
+  {
+   "name": "Solo",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "独奏"
+  },
+  {
+   "name": "SoloOff",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "独奏 关"
+  },
+  {
+   "name": "SoloOn",
+   "cat": "Audio",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "独奏 开"
+  },
+  {
+   "name": "CutDirect",
+   "cat": "Transition",
+   "desc": "Cuts the input directly to Output without changing Preview",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "将输入直接切至输出，而不更改预览"
+  },
+  {
+   "name": "FadeToBlack",
+   "cat": "Transition",
+   "desc": "Toggle FTB On/Off",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "切换 FTB 开/关"
+  },
+  {
+   "name": "QuickPlay",
+   "cat": "Transition",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "快速 播放"
+  },
+  {
+   "name": "SetFader",
+   "cat": "Transition",
+   "desc": "Set Master Fader T-Bar, 255 will cut to Preview Value = Fader 0-255",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置主推子 T-Bar，255 将切至预览 数值 = 推子 0-255"
+  },
+  {
+   "name": "SetTransitionDuration1",
+   "cat": "Transition",
+   "desc": "Change Transition Duration for Button 1 Value = Duration MS",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 1 的转场持续时间 数值 = 持续时间 毫秒"
+  },
+  {
+   "name": "SetTransitionDuration2",
+   "cat": "Transition",
+   "desc": "Change Transition Duration for Button 2 Value = Duration MS",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 2 的转场持续时间 数值 = 持续时间 毫秒"
+  },
+  {
+   "name": "SetTransitionDuration3",
+   "cat": "Transition",
+   "desc": "Change Transition Duration for Button 3 Value = Duration MS",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 3 的转场持续时间 数值 = 持续时间 毫秒"
+  },
+  {
+   "name": "SetTransitionDuration4",
+   "cat": "Transition",
+   "desc": "Change Transition Duration for Button 4 Value = Duration MS",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 4 的转场持续时间 数值 = 持续时间 毫秒"
+  },
+  {
+   "name": "SetTransitionEffect1",
+   "cat": "Transition",
+   "desc": "Change Transition for Button 1 Value = Transition",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 1 的转场 数值 = 转场"
+  },
+  {
+   "name": "SetTransitionEffect2",
+   "cat": "Transition",
+   "desc": "Change Transition for Button 2 Value = Transition",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 2 的转场 数值 = 转场"
+  },
+  {
+   "name": "SetTransitionEffect3",
+   "cat": "Transition",
+   "desc": "Change Transition for Button 3 Value = Transition",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 3 的转场 数值 = 转场"
+  },
+  {
+   "name": "SetTransitionEffect4",
+   "cat": "Transition",
+   "desc": "Change Transition for Button 4 Value = Transition",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改按钮 4 的转场 数值 = 转场"
+  },
+  {
+   "name": "Stinger1",
+   "cat": "Transition",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "动画转场 1"
+  },
+  {
+   "name": "Stinger2",
+   "cat": "Transition",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "动画转场 2"
+  },
+  {
+   "name": "Stinger3",
+   "cat": "Transition",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "动画转场 3"
+  },
+  {
+   "name": "Stinger4",
+   "cat": "Transition",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "动画转场 4"
+  },
+  {
+   "name": "Transition1",
+   "cat": "Transition",
+   "desc": "Clicks one of the four Transition buttons in the main vMix window.",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "点击主 vMix 窗口中的四个转场按钮之一。"
+  },
+  {
+   "name": "Transition2",
+   "cat": "Transition",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "转场 2"
+  },
+  {
+   "name": "Transition3",
+   "cat": "Transition",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "转场 3"
+  },
+  {
+   "name": "Transition4",
+   "cat": "Transition",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "转场 4"
+  },
+  {
+   "name": "Fullscreen",
+   "cat": "Output",
+   "desc": "Toggles Fullscreen On or Off",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "切换全屏开启或关闭"
+  },
+  {
+   "name": "FullscreenOff",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "全屏 关"
+  },
+  {
+   "name": "FullscreenOn",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "全屏 开"
+  },
+  {
+   "name": "SetOutput2",
+   "cat": "Output",
+   "desc": "Change what is displayed on Output 2. Output,Preview,MultiView,Input Value = Output, Preview, MultiView, Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输出 2 上显示的内容。输出、预览、多画面、输入 数值 = 输出、预览、多画面、输入"
+  },
+  {
+   "name": "SetOutput3",
+   "cat": "Output",
+   "desc": "Change what is displayed on Output 3. Output,Preview,MultiView,Input Value = Output, Preview, MultiView, Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输出 3 上显示的内容。输出、预览、多画面、输入 数值 = 输出、预览、多画面、输入"
+  },
+  {
+   "name": "SetOutput4",
+   "cat": "Output",
+   "desc": "Change what is displayed on Output 4. Output,Preview,MultiView,Input Value = Output, Preview, MultiView, Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输出 4 上显示的内容。输出、预览、多画面、输入 数值 = 输出、预览、多画面、输入"
+  },
+  {
+   "name": "SetOutputExternal2",
+   "cat": "Output",
+   "desc": "Change what is displayed on the External2 output. Output,Preview,MultiView,Input Value = Output, Preview, MultiView, Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改 External2 输出上显示的内容。输出、预览、多画面、输入 数值 = 输出、预览、多画面、输入"
+  },
+  {
+   "name": "SetOutputFullscreen",
+   "cat": "Output",
+   "desc": "Change what is displayed on the Fullscreen output. Output,Preview,MultiView,Input Value = Output, Preview, MultiView, Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改全屏输出上显示的内容。输出、预览、多画面、输入 数值 = 输出、预览、多画面、输入"
+  },
+  {
+   "name": "SetOutputFullscreen2",
+   "cat": "Output",
+   "desc": "Change what is displayed on the Fullscreen2 output. Output,Preview,MultiView,Input Value = Output, Preview, MultiView, Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改 Fullscreen2 输出上显示的内容。输出、预览、多画面、输入 数值 = 输出、预览、多画面、输入"
+  },
+  {
+   "name": "Snapshot",
+   "cat": "Output",
+   "desc": "Create a snapshot image of the current Output. Optional Value specifies save Filename, otherwise a save file window will appear. Filename can specify date, for example mysnapshot {0:dd MMM yyyy}.jpg Value = Value",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "创建当前输出的快照图像。可选数值指定保存文件名，否则将显示保存文件窗口。文件名可指定日期，例如 mysnapshot {0:dd MMM yyyy}.jpg 数值 = 数值"
+  },
+  {
+   "name": "SnapshotInput",
+   "cat": "Output",
+   "desc": "Create a snapshot image of the selected Input. Optional Value specifies save Filename, otherwise a save file window will appear. Filename can specify date, for example mysnapshot {0:dd MMM yyyy}.jpg Value = Value",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "创建已选输入的快照图像。可选数值指定保存文件名，否则将显示保存文件窗口。文件名可指定日期，例如 mysnapshot {0:dd MMM yyyy}.jpg 数值 = 数值"
+  },
+  {
+   "name": "StartExternal",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 外部输出"
+  },
+  {
+   "name": "StartMultiCorder",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 多 录制器"
+  },
+  {
+   "name": "StartRecording",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 录制"
+  },
+  {
+   "name": "StartSRTOutput",
+   "cat": "Output",
+   "desc": "Optional output number starting from 0. Leave blank to control Output 1 only. Value = Output",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "可选输出编号，从 0 开始。留空则仅控制输出 1。数值 = 输出"
+  },
+  {
+   "name": "StartStopExternal",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 停止 外部输出"
+  },
+  {
+   "name": "StartStopMultiCorder",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 停止 多 录制器"
+  },
+  {
+   "name": "StartStopRecording",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 停止 录制"
+  },
+  {
+   "name": "StartStopSRTOutput",
+   "cat": "Output",
+   "desc": "Optional output number starting from 0. Leave blank to control Output 1 only. Value = Output",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "可选输出编号，从 0 开始。留空则仅控制输出 1。数值 = 输出"
+  },
+  {
+   "name": "StartStopStreaming",
+   "cat": "Output",
+   "desc": "Optional stream number starting from 0. Leave blank to control all streams. Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "可选推流编号，从 0 开始。留空则控制所有推流。数值 = 推流"
+  },
+  {
+   "name": "StartStreaming",
+   "cat": "Output",
+   "desc": "Optional stream number starting from 0. Leave blank to control all streams. Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "可选推流编号，从 0 开始。留空则控制所有推流。数值 = 推流"
+  },
+  {
+   "name": "StopExternal",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "停止 外部输出"
+  },
+  {
+   "name": "StopMultiCorder",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "停止 多 录制器"
+  },
+  {
+   "name": "StopRecording",
+   "cat": "Output",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "停止 录制"
+  },
+  {
+   "name": "StopSRTOutput",
+   "cat": "Output",
+   "desc": "Optional output number starting from 0. Leave blank to control Output 1 only. Value = Output",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "可选输出编号，从 0 开始。留空则仅控制输出 1。数值 = 输出"
+  },
+  {
+   "name": "StopStreaming",
+   "cat": "Output",
+   "desc": "Optional stream number starting from 0. Leave blank to control all streams. Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "可选推流编号，从 0 开始。留空则控制所有推流。数值 = 推流"
+  },
+  {
+   "name": "StreamingSetKey",
+   "cat": "Output",
+   "desc": "Set Key on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,mystreamkey Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置自定义 RTMP 推流的密钥。可选推流编号从 0 开始位于开头，后跟逗号，例如 0,mystreamkey 数值 = 推流"
+  },
+  {
+   "name": "StreamingSetPassword",
+   "cat": "Output",
+   "desc": "Set Password on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,password Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置自定义 RTMP 推流的密码。可选推流编号从 0 开始位于开头，后跟逗号，例如 0,password 数值 = 推流"
+  },
+  {
+   "name": "StreamingSetURL",
+   "cat": "Output",
+   "desc": "Set URL on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,rtmp://myurl/ Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置自定义 RTMP 推流的 URL。可选推流编号从 0 开始位于开头，后跟逗号，例如 0,rtmp://myurl/ 数值 = 推流"
+  },
+  {
+   "name": "StreamingSetUsername",
+   "cat": "Output",
+   "desc": "Set Username on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,username Value = Stream",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "设置自定义 RTMP 推流的用户名。可选推流编号从 0 开始位于开头，后跟逗号，例如 0,username 数值 = 推流"
+  },
+  {
+   "name": "WriteDurationToRecordingLog",
+   "cat": "Output",
+   "desc": "Write current recording duration to log file with optional tag text Value. Value = Tag Text",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "将当前录制持续时间写入日志文件，并附带可选标签文本数值。数值 = 标签文本"
+  },
+  {
+   "name": "AdjustCountdown",
+   "cat": "Title",
+   "desc": "Seconds to add or subtract from current Countdown time Value = Seconds",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "从当前倒计时时间中增加或减少的秒数 数值 = 秒"
+  },
+  {
+   "name": "ChangeCountdown",
+   "cat": "Title",
+   "desc": "Change countdown time according to Value as hh:mm:ss (00:00:00) Value = Time 00:00:00",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值更改倒计时时间，格式为 hh:mm:ss (00:00:00) 数值 = 时间 00:00:00"
+  },
+  {
+   "name": "NextTitlePreset",
+   "cat": "Title",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "下一个 标题 预设"
+  },
+  {
+   "name": "PauseCountdown",
+   "cat": "Title",
+   "desc": "Pause or Resume Countdown or if complete, Start from beginning.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "暂停或恢复倒计时，如果已完成，则从头开始。"
+  },
+  {
+   "name": "PauseRender",
+   "cat": "Title",
+   "desc": "Freeze Title Input while making multiple updates",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "在进行多次更新时冻结标题输入"
+  },
+  {
+   "name": "PreviousTitlePreset",
+   "cat": "Title",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "上一个 标题 预设"
+  },
+  {
+   "name": "ResumeRender",
+   "cat": "Title",
+   "desc": "Resume Title Input rendering after making multiple updates",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "在进行多次更新后恢复标题输入渲染"
+  },
+  {
+   "name": "SelectTitlePreset",
+   "cat": "Title",
+   "desc": "Value = Preset Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 预设序号"
+  },
+  {
+   "name": "SetColor",
+   "cat": "Title",
+   "desc": "Change Color in Title using HTML #xxxxxxxx format. SelectedIndex or SelectedValue can be used to select object. Value = Color",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "使用 HTML #xxxxxxxx 格式更改标题中的颜色。可使用 SelectedIndex 或 SelectedValue 选择对象。数值 = 颜色"
+  },
+  {
+   "name": "SetCountdown",
+   "cat": "Title",
+   "desc": "Set countdown duration according to Value as hh:mm:ss (00:00:00) Value = Duration 00:00:00",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值设置倒计时持续时间，格式为 hh:mm:ss (00:00:00) 数值 = 持续时间 00:00:00"
+  },
+  {
+   "name": "SetImage",
+   "cat": "Title",
+   "desc": "Change Image in Title according to Filename or empty to clear. SelectedIndex or SelectedValue can be used to select image. Value = Filename",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据文件名更改标题中的图像，留空则清除。可使用 SelectedIndex 或 SelectedValue 选择图像。数值 = 文件名"
+  },
+  {
+   "name": "SetImageVisible",
+   "cat": "Title",
+   "desc": "Toggle Image Visibility in Title SelectedIndex or SelectedValue can be used to select image.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "切换标题中图像的可见性。可使用 SelectedIndex 或 SelectedValue 选择图像。"
+  },
+  {
+   "name": "SetImageVisibleOff",
+   "cat": "Title",
+   "desc": "Hide Image in Title SelectedIndex or SelectedValue can be used to select image.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "隐藏标题中的图像。可使用 SelectedIndex 或 SelectedValue 选择图像。"
+  },
+  {
+   "name": "SetImageVisibleOn",
+   "cat": "Title",
+   "desc": "Show Image in Title SelectedIndex or SelectedValue can be used to select image.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "显示标题中的图像。可使用 SelectedIndex 或 SelectedValue 选择图像。"
+  },
+  {
+   "name": "SetText",
+   "cat": "Title",
+   "desc": "Change Text in Title according to Value parameter. SelectedIndex or SelectedName can be used to select Text Field Value = Text",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值参数更改标题中的文本。可使用 SelectedIndex 或 SelectedName 选择文本字段。数值 = 文本"
+  },
+  {
+   "name": "SetTextColour",
+   "cat": "Title",
+   "desc": "Change Colour of Text in Title in HTML format (#xxxxxx) Value = Colour",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "以 HTML 格式（#xxxxxx）更改标题中文本的颜色。数值 = 颜色"
+  },
+  {
+   "name": "SetTextVisible",
+   "cat": "Title",
+   "desc": "Toggle Text Visibility in Title SelectedIndex or SelectedValue can be used to select text field.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "切换标题中文本的可见性。可使用 SelectedIndex 或 SelectedValue 选择文本字段。"
+  },
+  {
+   "name": "SetTextVisibleOff",
+   "cat": "Title",
+   "desc": "Hide Text in Title SelectedIndex or SelectedValue can be used to select text field.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "隐藏标题中的文本。可使用 SelectedIndex 或 SelectedValue 选择文本字段。"
+  },
+  {
+   "name": "SetTextVisibleOn",
+   "cat": "Title",
+   "desc": "Show Text in Title SelectedIndex or SelectedValue can be used to select text field.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "显示标题中的文本。可使用 SelectedIndex 或 SelectedValue 选择文本字段。"
+  },
+  {
+   "name": "SetTickerSpeed",
+   "cat": "Title",
+   "desc": "Change Ticker Speed. SelectedIndex or SelectedValue can be used to select ticker field. Value = Speed 0-1000",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改滚动字幕速度。可使用 SelectedIndex 或 SelectedValue 选择滚动字幕字段。数值 = 速度 0-1000"
+  },
+  {
+   "name": "StartCountdown",
+   "cat": "Title",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "开始 倒计时"
+  },
+  {
+   "name": "StopCountdown",
+   "cat": "Title",
+   "desc": "Stop and Reset Countdown",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "停止并重置倒计时"
+  },
+  {
+   "name": "SuspendCountdown",
+   "cat": "Title",
+   "desc": "Pause Countdown Only",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "仅暂停倒计时"
+  },
+  {
+   "name": "TitleBeginAnimation",
+   "cat": "Title",
+   "desc": "Value = Animation",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 动画"
+  },
+  {
+   "name": "ActiveInput",
+   "cat": "Input",
+   "desc": "Send to Output the selected Input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "将已选输入发送到输出"
+  },
+  {
+   "name": "AddInput",
+   "cat": "Input",
+   "desc": "Create a new Input based on information provided in Value. Video|c:\\path\\to\\video.avi Image|c:\\path\\to\\image.jpg Photos|c:\\path\\to\\folder Title|c:\\path\\to\\title.gtzip VideoList|c:\\path\\to\\playlist.m3u Colour|HTMLColor AudioFile|c:\\path\\to\\audio.wav Flash|c:\\path\\to\\flash.swf PowerPoint|c:\\path\\to\\powerpoint.pptx Value = Type|Filename",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "根据数值中提供的信息创建新输入。Video|c:\\path\\to\\video.avi Image|c:\\path\\to\\image.jpg Photos|c:\\path\\to\\folder Title|c:\\path\\to\\title.gtzip VideoList|c:\\path\\to\\playlist.m3u Colour|HTMLColor AudioFile|c:\\path\\to\\audio.wav Flash|c:\\path\\to\\flash.swf PowerPoint|c:\\path\\to\\powerpoint.pptx 数值 = 类型|文件名"
+  },
+  {
+   "name": "AutoPauseOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "自动 暂停 关"
+  },
+  {
+   "name": "AutoPauseOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "自动 暂停 开"
+  },
+  {
+   "name": "AutoPlayFirst",
+   "cat": "Input",
+   "desc": "Toggle automatically playing first item in a List with Transition",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "切换是否以转场自动播放列表中的第一个项目"
+  },
+  {
+   "name": "AutoPlayFirstOff",
+   "cat": "Input",
+   "desc": "Turn Off automatically playing first item in a List with Transition",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "关闭以转场自动播放列表中的第一个项目"
+  },
+  {
+   "name": "AutoPlayFirstOn",
+   "cat": "Input",
+   "desc": "Turn On automatically playing first item in a List with Transition",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "开启以转场自动播放列表中的第一个项目"
+  },
+  {
+   "name": "AutoPlayNext",
+   "cat": "Input",
+   "desc": "Toggle automatically playing next item in a List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "切换是否自动播放列表中的下一个项目"
+  },
+  {
+   "name": "AutoPlayNextOff",
+   "cat": "Input",
+   "desc": "Turn Off automatically playing next item in a List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "关闭自动播放列表中的下一个项目"
+  },
+  {
+   "name": "AutoPlayNextOn",
+   "cat": "Input",
+   "desc": "Turn On automatically playing next item in a List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "开启自动播放列表中的下一个项目"
+  },
+  {
+   "name": "AutoPlayOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "自动 播放 关"
+  },
+  {
+   "name": "AutoPlayOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "自动 播放 开"
+  },
+  {
+   "name": "AutoRestartOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "自动 重启 关"
+  },
+  {
+   "name": "AutoRestartOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "自动 重启 开"
+  },
+  {
+   "name": "ColourCorrectionAuto",
+   "cat": "Input",
+   "desc": "Basic Auto Colour Correction.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "基本自动色彩校正。"
+  },
+  {
+   "name": "ColourCorrectionReset",
+   "cat": "Input",
+   "desc": "Reset Colour Correction to Default Values.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "将色彩校正重置为默认值。"
+  },
+  {
+   "name": "CreateVirtualInput",
+   "cat": "Input",
+   "desc": "Create a new Virtual Input from the specified Input.",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "根据指定的输入创建新的虚拟输入。"
+  },
+  {
+   "name": "DeinterlaceOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "去隔行 关"
+  },
+  {
+   "name": "DeinterlaceOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "去隔行 开"
+  },
+  {
+   "name": "InputPreviewHide",
+   "cat": "Input",
+   "desc": "Hides large preview of input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "隐藏输入的大预览"
+  },
+  {
+   "name": "InputPreviewShow",
+   "cat": "Input",
+   "desc": "Shows large preview of input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "显示输入的大预览"
+  },
+  {
+   "name": "InputPreviewShowHide",
+   "cat": "Input",
+   "desc": "Toggles large preview of input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "切换输入的大预览"
+  },
+  {
+   "name": "LayerOff",
+   "cat": "Input",
+   "desc": "Turn Off Layer For Input At Index (starting from 1) Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "关闭指定输入的图层，序号从 1 开始。数值 = 序号"
+  },
+  {
+   "name": "LayerOn",
+   "cat": "Input",
+   "desc": "Turn On Layer For Input At Index (starting from 1) Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "开启指定输入的图层，序号从 1 开始。数值 = 序号"
+  },
+  {
+   "name": "LayerOnOff",
+   "cat": "Input",
+   "desc": "Toggle On/Off Layer For Input At Index (starting from 1) Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "切换指定输入的图层开启/关闭，序号从 1 开始。数值 = 序号"
+  },
+  {
+   "name": "ListAdd",
+   "cat": "Input",
+   "desc": "Add Filename to List Value = Filename",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "将文件名添加到列表 数值 = 文件名"
+  },
+  {
+   "name": "ListExport",
+   "cat": "Input",
+   "desc": "Export List as M3U to Filename Value = Filename",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "将列表导出为 M3U 到文件名 数值 = 文件名"
+  },
+  {
+   "name": "ListPlayOut",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "列表 播放 关闭"
+  },
+  {
+   "name": "ListRemove",
+   "cat": "Input",
+   "desc": "Remove from List by Index starting from 1 Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "按序号从列表中移除，序号从 1 开始 数值 = 序号"
+  },
+  {
+   "name": "ListRemoveAll",
+   "cat": "Input",
+   "desc": "Remove all items from List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "从列表中移除所有项目"
+  },
+  {
+   "name": "ListShowHide",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "列表 显示 隐藏"
+  },
+  {
+   "name": "ListShuffle",
+   "cat": "Input",
+   "desc": "Shuffle (randomize) List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "随机打乱列表"
+  },
+  {
+   "name": "LivePlayPause",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "直播 播放 暂停"
+  },
+  {
+   "name": "LoopOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "循环 关"
+  },
+  {
+   "name": "LoopOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "循环 开"
+  },
+  {
+   "name": "MarkIn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "标记 开启"
+  },
+  {
+   "name": "MarkOut",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "标记 关闭"
+  },
+  {
+   "name": "MarkReset",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "标记 重置"
+  },
+  {
+   "name": "MarkResetIn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "标记 重置 开启"
+  },
+  {
+   "name": "MarkResetOut",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "标记 重置 关闭"
+  },
+  {
+   "name": "MirrorOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "镜像 关"
+  },
+  {
+   "name": "MirrorOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "镜像 开"
+  },
+  {
+   "name": "MoveInput",
+   "cat": "Input",
+   "desc": "Value = Number",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 编号"
+  },
+  {
+   "name": "MoveLayer",
+   "cat": "Input",
+   "desc": "Move Layer in Input according to Value parameter. Example: 1,2 moves Layer1 to Layer2 Value = FromIndex,ToIndex",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值参数移动输入中的图层。示例：1,2 将图层1移动到图层2 数值 = FromIndex,ToIndex"
+  },
+  {
+   "name": "NextItem",
+   "cat": "Input",
+   "desc": "Move to next item in List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "移动到列表中的下一项"
+  },
+  {
+   "name": "NextPicture",
+   "cat": "Input",
+   "desc": "Move to Next Picture for Photo and PowerPoint Inputs",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "对于照片和 PowerPoint 输入，移动到下一张图片"
+  },
+  {
+   "name": "Pause",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "暂停"
+  },
+  {
+   "name": "Play",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "播放"
+  },
+  {
+   "name": "PlayPause",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "播放 暂停"
+  },
+  {
+   "name": "PreviewInput",
+   "cat": "Input",
+   "desc": "Send to Preview the selected Input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "将已选输入发送到预览"
+  },
+  {
+   "name": "PreviewInputNext",
+   "cat": "Input",
+   "desc": "Send to Preview the next Input",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "将下一个输入发送到预览"
+  },
+  {
+   "name": "PreviewInputPrevious",
+   "cat": "Input",
+   "desc": "Send to Preview the previous Input",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "将上一个输入发送到预览"
+  },
+  {
+   "name": "PreviousItem",
+   "cat": "Input",
+   "desc": "Move to previous item in List",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "移动到列表中的上一项"
+  },
+  {
+   "name": "PreviousPicture",
+   "cat": "Input",
+   "desc": "Move to Previous Picture for Photo and PowerPoint Inputs",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "对于照片和 PowerPoint 输入，移动到上一张图片"
+  },
+  {
+   "name": "RemoveInput",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "移除 输入"
+  },
+  {
+   "name": "ResetInput",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "重置 输入"
+  },
+  {
+   "name": "Restart",
+   "cat": "Input",
+   "desc": "Restart selected Input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "重新启动已选输入"
+  },
+  {
+   "name": "SaveVideoDelay",
+   "cat": "Input",
+   "desc": "Save video clip from Video Delay according to Duration in milliseconds",
+   "params": "Input,Duration",
+   "params_cn": "输入、持续时间",
+   "desc_cn": "根据持续时间（毫秒）从视频延迟中保存视频片段"
+  },
+  {
+   "name": "SelectCategory",
+   "cat": "Input",
+   "desc": "Change to Category according to Value (All,Red,Green,Orange,Purple,Aqua,Blue,Custom1-16,Search) Value = Category",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "根据数值切换到类别（All,Red,Green,Orange,Purple,Aqua,Blue,Custom1-16,Search） 数值 = 类别"
+  },
+  {
+   "name": "SelectIndex",
+   "cat": "Input",
+   "desc": "Photos,List: Selects item in List according to Value starting from number 1 Virtual Set: Zooms to selected preset using the current speed settings Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "照片、列表：根据数值选择列表中的项目，从编号 1 开始 虚拟场景：使用当前速度设置缩放到所选预设 数值 = 序号"
+  },
+  {
+   "name": "SetAlpha",
+   "cat": "Input",
+   "desc": "Set Input transparency according to Value. 0 is transparent, 255 is opaque Value = Alpha 0-255",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值设置输入透明度。0 为透明，255 为不透明 数值 = Alpha 0-255"
+  },
+  {
+   "name": "SetCCGainB",
+   "cat": "Input",
+   "desc": "Change Gain R level of Input. 1=Original Value = Value 0-2",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的增益 R 级别。1=原始值 数值 = 数值 0-2"
+  },
+  {
+   "name": "SetCCGainG",
+   "cat": "Input",
+   "desc": "Change Gain R level of Input. 1=Original Value = Value 0-2",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的增益 R 级别。1=原始值 数值 = 数值 0-2"
+  },
+  {
+   "name": "SetCCGainR",
+   "cat": "Input",
+   "desc": "Change Gain R level of Input. 1=Original Value = Value 0-2",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的增益 R 级别。1=原始值 数值 = 数值 0-2"
+  },
+  {
+   "name": "SetCCGainRGB",
+   "cat": "Input",
+   "desc": "Change Gain RGB level of Input. 1=Original Value = Value 0-2",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的增益 RGB 级别。1=原始值 数值 = 数值 0-2"
+  },
+  {
+   "name": "SetCCGammaB",
+   "cat": "Input",
+   "desc": "Change Gamma B level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的伽马 B 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCGammaG",
+   "cat": "Input",
+   "desc": "Change Gamma G level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的伽马 G 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCGammaR",
+   "cat": "Input",
+   "desc": "Change Gamma R level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的伽马 R 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCGammaRGB",
+   "cat": "Input",
+   "desc": "Change Gamma RGB level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的伽马 RGB 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCHue",
+   "cat": "Input",
+   "desc": "Change Hue level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的色相级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCLiftB",
+   "cat": "Input",
+   "desc": "Change Lift B level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的提升 B 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCLiftG",
+   "cat": "Input",
+   "desc": "Change Lift G level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的提升 G 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCLiftR",
+   "cat": "Input",
+   "desc": "Change Lift R level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的提升 R 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCLiftRGB",
+   "cat": "Input",
+   "desc": "Change Lift RGB level of Input. 0=Original Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的提升 RGB 级别。0=原始值 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetCCSaturation",
+   "cat": "Input",
+   "desc": "Change Saturation level of Input. 0=Original, -1=Greyscale Value = Value -1-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的饱和度。0=原始，-1=灰度 数值 = 数值 -1-1"
+  },
+  {
+   "name": "SetDynamicInput1",
+   "cat": "Input",
+   "desc": "Set Dynamic Input from Input Name or Number Value = Input",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "从输入名称或编号设置动态输入 数值 = 输入"
+  },
+  {
+   "name": "SetDynamicInput2",
+   "cat": "Input",
+   "desc": "Set Dynamic Input from Input Name or Number Value = Input",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "从输入名称或编号设置动态输入 数值 = 输入"
+  },
+  {
+   "name": "SetDynamicInput3",
+   "cat": "Input",
+   "desc": "Set Dynamic Input from Input Name or Number Value = Input",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "从输入名称或编号设置动态输入 数值 = 输入"
+  },
+  {
+   "name": "SetDynamicInput4",
+   "cat": "Input",
+   "desc": "Set Dynamic Input from Input Name or Number Value = Input",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "从输入名称或编号设置动态输入 数值 = 输入"
+  },
+  {
+   "name": "SetInputName",
+   "cat": "Input",
+   "desc": "Set the Display Name of the Input Value = Name",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置输入的显示名称 数值 = 名称"
+  },
+  {
+   "name": "SetLayer",
+   "cat": "Input",
+   "desc": "Change Layer in Input according to Value parameter. Example: 1,2 changes Layer1 to Input2 Value = Index,Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值参数更改输入中的图层。示例：1,2 将图层1更改为输入2 数值 = 序号,输入"
+  },
+  {
+   "name": "SetPanX",
+   "cat": "Input",
+   "desc": "Change current PanX value of Input. 0=centered, -2=100% to left, 2=100% to right Value = Value -2-2",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的当前 PanX 值。0=居中，-2=向左 100%，2=向右 100% 数值 = 数值 -2-2"
+  },
+  {
+   "name": "SetPanY",
+   "cat": "Input",
+   "desc": "Change current PanY value of Input. 0=centered, -2=100% to bottom, 2=100% to top Value = Value -2-2",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的当前 PanY 值。0=居中，-2=向下 100%，2=向上 100% 数值 = 数值 -2-2"
+  },
+  {
+   "name": "SetPictureEffect",
+   "cat": "Input",
+   "desc": "Set transition effect for Photos and PowerPoint Inputs (Fade, Zoom, etc) Value = Transition",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置照片和 PowerPoint 输入的转场效果（淡入淡出、缩放等） 数值 = 转场"
+  },
+  {
+   "name": "SetPictureEffectDuration",
+   "cat": "Input",
+   "desc": "Set duration of transition effect in Milliseconds Value = Duration MS",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置转场效果的持续时间（毫秒） 数值 = 持续时间 毫秒"
+  },
+  {
+   "name": "SetPictureTransition",
+   "cat": "Input",
+   "desc": "Set transition time between Photos and PowerPoint slides in Seconds Value = Seconds",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置照片和 PowerPoint 幻灯片之间的转场时间（秒） 数值 = 秒"
+  },
+  {
+   "name": "SetPosition",
+   "cat": "Input",
+   "desc": "Set Position of selected Input according to Value in Milliseconds Value = Milliseconds",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值（毫秒）设置已选输入的位置 数值 = 毫秒"
+  },
+  {
+   "name": "SetRate",
+   "cat": "Input",
+   "desc": "Set Playback speed/rate for Videos and Video Delays 0.5=50%,1=100%,2=200% etc Value = Speed 0.1-4",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置视频和视频延迟的播放速度/速率 0.5=50%，1=100%，2=200% 等 数值 = 速度 0.1-4"
+  },
+  {
+   "name": "SetRateSlowMotion",
+   "cat": "Input",
+   "desc": "Set Slow Motion speed for Instant Replay 0.5=50%,1=100% etc Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "设置即时回放的慢动作速度 0.5=50%，1=100% 等 数值 = 速度 0-1"
+  },
+  {
+   "name": "SetZoom",
+   "cat": "Input",
+   "desc": "Change current Zoom level of Input. 1=100%, 0.5=50%, 2=200% Value = Value 0-5",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "更改输入的当前缩放级别。1=100%，0.5=50%，2=200% 数值 = 数值 0-5"
+  },
+  {
+   "name": "SharpenOff",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "锐化 关"
+  },
+  {
+   "name": "SharpenOn",
+   "cat": "Input",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "锐化 开"
+  },
+  {
+   "name": "VideoCallAudioSource",
+   "cat": "Input",
+   "desc": "Master,Headphones,BusA,BusB,BusC,BusD,BusE,BusF,BusG Value = Source",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "主输出,耳机,音频总线A,音频总线B,音频总线C,音频总线D,音频总线E,音频总线F,音频总线G 数值 = 源"
+  },
+  {
+   "name": "VideoCallVideoSource",
+   "cat": "Input",
+   "desc": "Output1,Output2,Output3,Output4 Value = Source",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "输出1,输出2,输出3,输出4 数值 = 源"
+  },
+  {
+   "name": "VideoDelayStartRecording",
+   "cat": "Input",
+   "desc": "Start Video Delay Recording",
+   "params": "Input,Duration",
+   "params_cn": "输入、持续时间",
+   "desc_cn": "开始视频延迟录制"
+  },
+  {
+   "name": "VideoDelayStartStopRecording",
+   "cat": "Input",
+   "desc": "Toggle Video Delay Recording",
+   "params": "Input,Duration",
+   "params_cn": "输入、持续时间",
+   "desc_cn": "切换视频延迟录制"
+  },
+  {
+   "name": "VideoDelayStopRecording",
+   "cat": "Input",
+   "desc": "Stop Video Delay Recording",
+   "params": "Input,Duration",
+   "params_cn": "输入、持续时间",
+   "desc_cn": "停止视频延迟录制"
+  },
+  {
+   "name": "WaitForCompletion",
+   "cat": "Input",
+   "desc": "Wait for a Video Input to reach the end of playback.",
+   "params": "Input,Duration",
+   "params_cn": "输入、持续时间",
+   "desc_cn": "等待视频输入播放到结尾。"
+  },
+  {
+   "name": "MoveMultiViewOverlay",
+   "cat": "Overlay",
+   "desc": "Move Overlay in Input MultiView according to Value parameter. Example: 1,2 moves Overlay1 to Overlay2 Value = FromIndex,ToIndex",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值参数移动输入多画面中的叠加。示例：1,2 将叠加1移动到叠加2 数值 = 起始序号,目标序号"
+  },
+  {
+   "name": "MultiViewOverlay",
+   "cat": "Overlay",
+   "desc": "Toggle On/Off MultiView Overlay For Input At Index (starting from 1) Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "切换位于指定序号的输入的多画面叠加开启/关闭（从1开始） 数值 = 序号"
+  },
+  {
+   "name": "MultiViewOverlayOff",
+   "cat": "Overlay",
+   "desc": "Turn Off MultiView Overlay For Input At Index (starting from 1) Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "关闭位于指定序号的输入的多画面叠加（从1开始） 数值 = 序号"
+  },
+  {
+   "name": "MultiViewOverlayOn",
+   "cat": "Overlay",
+   "desc": "Turn On MultiView Overlay For Input At Index (starting from 1) Value = Index",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "开启位于指定序号的输入的多画面叠加（从1开始） 数值 = 序号"
+  },
+  {
+   "name": "OverlayInput1",
+   "cat": "Overlay",
+   "desc": "Toggle Overlay1 On/Off with selected Input using configured Transition",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "使用已配置的转场，以已选输入切换叠加1开启/关闭"
+  },
+  {
+   "name": "OverlayInput1In",
+   "cat": "Overlay",
+   "desc": "Transition Out to Overlay1 with selected Input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "使用已选输入转场输出到叠加1"
+  },
+  {
+   "name": "OverlayInput1Last",
+   "cat": "Overlay",
+   "desc": "Toggle Overlay1 On/Off with last used Input on this channel",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "使用此声道上次使用的输入切换叠加1开启/关闭"
+  },
+  {
+   "name": "OverlayInput1Off",
+   "cat": "Overlay",
+   "desc": "Immediately switch Overlay1 Off (Cut)",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "立即关闭叠加1（硬切）"
+  },
+  {
+   "name": "OverlayInput1Out",
+   "cat": "Overlay",
+   "desc": "Transition Out Overlay1",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "转场退出叠加1"
+  },
+  {
+   "name": "OverlayInput1Zoom",
+   "cat": "Overlay",
+   "desc": "Zooms PIP Overlay to fill Fullscreen and vice versa",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "缩放画中画叠加以填满全屏，反之亦然"
+  },
+  {
+   "name": "OverlayInput2",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "叠加 输入 2"
+  },
+  {
+   "name": "OverlayInput2In",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "叠加 输入 2 开启"
+  },
+  {
+   "name": "OverlayInput2Last",
+   "cat": "Overlay",
+   "desc": "Toggle Overlay2 On/Off with last used Input on this channel",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "使用此声道上次使用的输入切换叠加2开启/关闭"
+  },
+  {
+   "name": "OverlayInput2Off",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 2 关"
+  },
+  {
+   "name": "OverlayInput2Out",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 2 关闭"
+  },
+  {
+   "name": "OverlayInput2Zoom",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 2 缩放"
+  },
+  {
+   "name": "OverlayInput3",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "叠加 输入 3"
+  },
+  {
+   "name": "OverlayInput3In",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "叠加 输入 3 开启"
+  },
+  {
+   "name": "OverlayInput3Last",
+   "cat": "Overlay",
+   "desc": "Toggle Overlay3 On/Off with last used Input on this channel",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "使用此声道上次使用的输入切换叠加3 开/关"
+  },
+  {
+   "name": "OverlayInput3Off",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 3 关"
+  },
+  {
+   "name": "OverlayInput3Out",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 3 关闭"
+  },
+  {
+   "name": "OverlayInput3Zoom",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 3 缩放"
+  },
+  {
+   "name": "OverlayInput4",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "叠加 输入 4"
+  },
+  {
+   "name": "OverlayInput4In",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "叠加 输入 4 开启"
+  },
+  {
+   "name": "OverlayInput4Last",
+   "cat": "Overlay",
+   "desc": "Toggle Overlay4 On/Off with last used Input on this channel",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "使用此声道上次使用的输入切换叠加4 开/关"
+  },
+  {
+   "name": "OverlayInput4Off",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 4 关"
+  },
+  {
+   "name": "OverlayInput4Out",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 4 关闭"
+  },
+  {
+   "name": "OverlayInput4Zoom",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "叠加 输入 4 缩放"
+  },
+  {
+   "name": "OverlayInputAllOff",
+   "cat": "Overlay",
+   "desc": "Immediately switch all Overlays Off",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "立即关闭所有叠加"
+  },
+  {
+   "name": "PreviewOverlayInput1",
+   "cat": "Overlay",
+   "desc": "Preview Overlay1 using the selected Input",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "使用已选输入预览叠加1"
+  },
+  {
+   "name": "PreviewOverlayInput2",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "预览 叠加 输入 2"
+  },
+  {
+   "name": "PreviewOverlayInput3",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "预览 叠加 输入 3"
+  },
+  {
+   "name": "PreviewOverlayInput4",
+   "cat": "Overlay",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "预览 叠加 输入 4"
+  },
+  {
+   "name": "SetMultiViewOverlay",
+   "cat": "Overlay",
+   "desc": "Change Layer in Input MultiView according to Value parameter. Example: 1,2 changes Layer 1 to Input2 Value = Index,Input",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "根据数值参数更改输入多画面中的图层。示例：1,2 将图层1更改为输入2 数值 = 序号,输入"
+  },
+  {
+   "name": "NextPlayListEntry",
+   "cat": "PlayList",
+   "desc": "Move to Next Item in a running PlayList",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "移动到正在运行的播放列表中的下一项"
+  },
+  {
+   "name": "PreviousPlayListEntry",
+   "cat": "PlayList",
+   "desc": "Move to Previous Item in a running PlayList",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "移动到正在运行的播放列表中的上一项"
+  },
+  {
+   "name": "SelectPlayList",
+   "cat": "PlayList",
+   "desc": "Open PlayList with Name matching Value Value = PlayList",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "打开名称与数值匹配的播放列表 数值 = 播放列表"
+  },
+  {
+   "name": "StartPlayList",
+   "cat": "PlayList",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "开始 播放 列表"
+  },
+  {
+   "name": "StopPlayList",
+   "cat": "PlayList",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "停止 播放 列表"
+  },
+  {
+   "name": "ScriptStart",
+   "cat": "Scripting",
+   "desc": "Value = Script Name",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 脚本名称"
+  },
+  {
+   "name": "ScriptStartDynamic",
+   "cat": "Scripting",
+   "desc": "Start a dynamic script using code specified as the Value. Value = Code",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "使用指定为数值的代码启动动态脚本。数值 = 代码"
+  },
+  {
+   "name": "ScriptStop",
+   "cat": "Scripting",
+   "desc": "Value = Script Name",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 脚本名称"
+  },
+  {
+   "name": "ScriptStopAll",
+   "cat": "Scripting",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "脚本 停止 全部"
+  },
+  {
+   "name": "ScriptStopDynamic",
+   "cat": "Scripting",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "脚本 停止 动态值"
+  },
+  {
+   "name": "ReplayACamera1",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 1"
+  },
+  {
+   "name": "ReplayACamera2",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 2"
+  },
+  {
+   "name": "ReplayACamera3",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 3"
+  },
+  {
+   "name": "ReplayACamera4",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 4"
+  },
+  {
+   "name": "ReplayACamera5",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 5"
+  },
+  {
+   "name": "ReplayACamera6",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 6"
+  },
+  {
+   "name": "ReplayACamera7",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 7"
+  },
+  {
+   "name": "ReplayACamera8",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 A 机位 8"
+  },
+  {
+   "name": "ReplayBCamera1",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 1"
+  },
+  {
+   "name": "ReplayBCamera2",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 2"
+  },
+  {
+   "name": "ReplayBCamera3",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 3"
+  },
+  {
+   "name": "ReplayBCamera4",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 4"
+  },
+  {
+   "name": "ReplayBCamera5",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 5"
+  },
+  {
+   "name": "ReplayBCamera6",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 6"
+  },
+  {
+   "name": "ReplayBCamera7",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 7"
+  },
+  {
+   "name": "ReplayBCamera8",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 B 机位 8"
+  },
+  {
+   "name": "ReplayCamera1",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 1"
+  },
+  {
+   "name": "ReplayCamera2",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 2"
+  },
+  {
+   "name": "ReplayCamera3",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 3"
+  },
+  {
+   "name": "ReplayCamera4",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 4"
+  },
+  {
+   "name": "ReplayCamera5",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 5"
+  },
+  {
+   "name": "ReplayCamera6",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 6"
+  },
+  {
+   "name": "ReplayCamera7",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 7"
+  },
+  {
+   "name": "ReplayCamera8",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 机位 8"
+  },
+  {
+   "name": "ReplayChangeDirection",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 更改 方向"
+  },
+  {
+   "name": "ReplayChangeSpeed",
+   "cat": "Replay",
+   "desc": "Value = Speed",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 速度"
+  },
+  {
+   "name": "ReplayCopyLastEvent",
+   "cat": "Replay",
+   "desc": "Value = Event List 0-19",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 事件列表 0-19"
+  },
+  {
+   "name": "ReplayCopySelectedEvent",
+   "cat": "Replay",
+   "desc": "Value = Event List 0-19",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 事件列表 0-19"
+  },
+  {
+   "name": "ReplayDeleteLastEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 删除 最后一个 事件"
+  },
+  {
+   "name": "ReplayDeleteSelectedEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 删除 已选 事件"
+  },
+  {
+   "name": "ReplayDuplicateLastEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 复制 最后一个 事件"
+  },
+  {
+   "name": "ReplayDuplicateSelectedEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 复制 已选 事件"
+  },
+  {
+   "name": "ReplayExportLastEvent",
+   "cat": "Replay",
+   "desc": "Value = Folder",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 文件夹"
+  },
+  {
+   "name": "ReplayFastBackward",
+   "cat": "Replay",
+   "desc": "1-30x Value = Speed",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "1-30x 数值 = 速度"
+  },
+  {
+   "name": "ReplayFastForward",
+   "cat": "Replay",
+   "desc": "1-30x Value = Speed",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "1-30x 数值 = 速度"
+  },
+  {
+   "name": "ReplayJumpFrames",
+   "cat": "Replay",
+   "desc": "Value = Frames",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 帧"
+  },
+  {
+   "name": "ReplayJumpFramesFastOff",
+   "cat": "Replay",
+   "desc": "ReplayJumpFrames jumps 1 frame for each value instead of 1 second.",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "ReplayJumpFrames 按每个数值跳转1帧，而不是1秒。"
+  },
+  {
+   "name": "ReplayJumpFramesFastOn",
+   "cat": "Replay",
+   "desc": "ReplayJumpFrames jumps 1 second for each value instead of 1 frame.",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "ReplayJumpFrames 按每个数值跳转1秒，而不是1帧。"
+  },
+  {
+   "name": "ReplayJumpToNow",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 跳转 到 当前"
+  },
+  {
+   "name": "ReplayLastEventCameraOff",
+   "cat": "Replay",
+   "desc": "Turns off the specified camera angle (1-8) Value = Camera",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "关闭指定的机位角度 (1-8) 数值 = 机位"
+  },
+  {
+   "name": "ReplayLastEventCameraOn",
+   "cat": "Replay",
+   "desc": "Turns on the specified camera angle (1-8) Value = Camera",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "开启指定的机位角度 (1-8) 数值 = 机位"
+  },
+  {
+   "name": "ReplayLastEventSingleCameraOn",
+   "cat": "Replay",
+   "desc": "Turns on only the specified camera angle (1-8) Value = Camera",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "仅开启指定的机位角度 (1-8) 数值 = 机位"
+  },
+  {
+   "name": "ReplayLive",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 直播"
+  },
+  {
+   "name": "ReplayLiveToggle",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 直播 切换"
+  },
+  {
+   "name": "ReplayMarkCancel",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 标记 取消"
+  },
+  {
+   "name": "ReplayMarkIn",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 标记 开启"
+  },
+  {
+   "name": "ReplayMarkInLive",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 标记 开启 直播"
+  },
+  {
+   "name": "ReplayMarkInOut",
+   "cat": "Replay",
+   "desc": "Number of previous seconds to use when creating a new event. Value = Seconds",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "创建新事件时使用的之前秒数。数值 = 秒"
+  },
+  {
+   "name": "ReplayMarkInOutLive",
+   "cat": "Replay",
+   "desc": "Number of previous seconds to use when creating a new event. Value = Seconds",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "创建新事件时使用的之前秒数。数值 = 秒"
+  },
+  {
+   "name": "ReplayMarkInOutLiveFuture",
+   "cat": "Replay",
+   "desc": "Number of seconds into the future to use when creating a new event. Value = Seconds",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "创建新事件时使用的未来秒数。数值 = 秒"
+  },
+  {
+   "name": "ReplayMarkInOutRecorded",
+   "cat": "Replay",
+   "desc": "Number of previous seconds to use when creating a new event. Value = Seconds",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "创建新事件时使用的之前秒数。数值 = 秒"
+  },
+  {
+   "name": "ReplayMarkInRecorded",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 标记 开启 已录制"
+  },
+  {
+   "name": "ReplayMarkInRecordedNow",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 标记 开启 已录制 当前"
+  },
+  {
+   "name": "ReplayMarkOut",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 标记 关闭"
+  },
+  {
+   "name": "ReplayMoveLastEvent",
+   "cat": "Replay",
+   "desc": "Value = Event List 0-19",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 事件列表 0-19"
+  },
+  {
+   "name": "ReplayMoveSelectedEvent",
+   "cat": "Replay",
+   "desc": "Value = Event List 0-19",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 事件列表 0-19"
+  },
+  {
+   "name": "ReplayMoveSelectedEventDown",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 移动 已选 事件 向下"
+  },
+  {
+   "name": "ReplayMoveSelectedEventUp",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 移动 已选 事件 向上"
+  },
+  {
+   "name": "ReplayMoveSelectedInPoint",
+   "cat": "Replay",
+   "desc": "Value = Frames",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 帧"
+  },
+  {
+   "name": "ReplayMoveSelectedOutPoint",
+   "cat": "Replay",
+   "desc": "Value = Frames",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 帧"
+  },
+  {
+   "name": "ReplayPause",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 暂停"
+  },
+  {
+   "name": "ReplayPlay",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放"
+  },
+  {
+   "name": "ReplayPlayAllEvents",
+   "cat": "Replay",
+   "desc": "Play all Events in active list",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "播放当前激活列表中的所有事件"
+  },
+  {
+   "name": "ReplayPlayAllEventsToOutput",
+   "cat": "Replay",
+   "desc": "Play all Events in active list",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "播放当前激活列表中的所有事件"
+  },
+  {
+   "name": "ReplayPlayBackward",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 后退"
+  },
+  {
+   "name": "ReplayPlayEvent",
+   "cat": "Replay",
+   "desc": "Value = Event Number 0-1000",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 事件编号 0-1000"
+  },
+  {
+   "name": "ReplayPlayEventsByID",
+   "cat": "Replay",
+   "desc": "Value = List of IDs",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = ID 列表"
+  },
+  {
+   "name": "ReplayPlayEventsByIDToOutput",
+   "cat": "Replay",
+   "desc": "Value = List of IDs",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = ID 列表"
+  },
+  {
+   "name": "ReplayPlayEventToOutput",
+   "cat": "Replay",
+   "desc": "Value = Event Number 0-1000",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "数值 = 事件编号 0-1000"
+  },
+  {
+   "name": "ReplayPlayForward",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 前进"
+  },
+  {
+   "name": "ReplayPlayLastEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 最后一个 事件"
+  },
+  {
+   "name": "ReplayPlayLastEventToOutput",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 最后一个 事件 到 输出"
+  },
+  {
+   "name": "ReplayPlayNext",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 下一个"
+  },
+  {
+   "name": "ReplayPlayPause",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 暂停"
+  },
+  {
+   "name": "ReplayPlayPrevious",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 上一个"
+  },
+  {
+   "name": "ReplayPlaySelectedEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 已选 事件"
+  },
+  {
+   "name": "ReplayPlaySelectedEventToOutput",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 播放 已选 事件 到 输出"
+  },
+  {
+   "name": "ReplayRecorded",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 已录制"
+  },
+  {
+   "name": "ReplaySelectAllEvents",
+   "cat": "Replay",
+   "desc": "Select all events in active channel.",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "选择当前激活声道中的所有事件。"
+  },
+  {
+   "name": "ReplaySelectChannelA",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 选择 声道 A"
+  },
+  {
+   "name": "ReplaySelectChannelAB",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 选择 声道 A/B"
+  },
+  {
+   "name": "ReplaySelectChannelB",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 选择 声道 B"
+  },
+  {
+   "name": "ReplaySelectedEventCameraOff",
+   "cat": "Replay",
+   "desc": "Turns off the specified camera angle (1-8) Value = Camera",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "关闭指定的机位角度 (1-8) 数值 = 机位"
+  },
+  {
+   "name": "ReplaySelectedEventCameraOn",
+   "cat": "Replay",
+   "desc": "Turns on the specified camera angle (1-8) Value = Camera",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "开启指定的机位角度 (1-8) 数值 = 机位"
+  },
+  {
+   "name": "ReplaySelectedEventSingleCameraOn",
+   "cat": "Replay",
+   "desc": "Turns on only the specified camera angle (1-8) Value = Camera",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "仅开启指定的机位角度 (1-8) 数值 = 机位"
+  },
+  {
+   "name": "ReplaySelectEvents1",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 1"
+  },
+  {
+   "name": "ReplaySelectEvents10",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 10"
+  },
+  {
+   "name": "ReplaySelectEvents11",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 11"
+  },
+  {
+   "name": "ReplaySelectEvents12",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 12"
+  },
+  {
+   "name": "ReplaySelectEvents13",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 13"
+  },
+  {
+   "name": "ReplaySelectEvents14",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 14"
+  },
+  {
+   "name": "ReplaySelectEvents15",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 15"
+  },
+  {
+   "name": "ReplaySelectEvents16",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 16"
+  },
+  {
+   "name": "ReplaySelectEvents17",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 17"
+  },
+  {
+   "name": "ReplaySelectEvents18",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 18"
+  },
+  {
+   "name": "ReplaySelectEvents19",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 19"
+  },
+  {
+   "name": "ReplaySelectEvents2",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 2"
+  },
+  {
+   "name": "ReplaySelectEvents20",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 20"
+  },
+  {
+   "name": "ReplaySelectEvents3",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 3"
+  },
+  {
+   "name": "ReplaySelectEvents4",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 4"
+  },
+  {
+   "name": "ReplaySelectEvents5",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 5"
+  },
+  {
+   "name": "ReplaySelectEvents6",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 6"
+  },
+  {
+   "name": "ReplaySelectEvents7",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 7"
+  },
+  {
+   "name": "ReplaySelectEvents8",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 8"
+  },
+  {
+   "name": "ReplaySelectEvents9",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 事件 9"
+  },
+  {
+   "name": "ReplaySelectFirstEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 第一个 事件"
+  },
+  {
+   "name": "ReplaySelectLastEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 最后一个 事件"
+  },
+  {
+   "name": "ReplaySelectNextEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 下一个 事件"
+  },
+  {
+   "name": "ReplaySelectPreviousEvent",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 选择 上一个 事件"
+  },
+  {
+   "name": "ReplaySetAudioSource",
+   "cat": "Replay",
+   "desc": "Name as per dropdown box. e.g 'Camera1' Value = AudioSource",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "名称按下拉框所示。例如 'Camera1' 数值 = 音频源"
+  },
+  {
+   "name": "ReplaySetChannelAToBTimecode",
+   "cat": "Replay",
+   "desc": "Set A Timecode to B Timecode",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "将 A 时间码设置为 B 时间码"
+  },
+  {
+   "name": "ReplaySetChannelBToATimecode",
+   "cat": "Replay",
+   "desc": "Set B Timecode to A Timecode",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "将 B 时间码设置为 A 时间码"
+  },
+  {
+   "name": "ReplaySetDirectionBackward",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 设置 方向 后退"
+  },
+  {
+   "name": "ReplaySetDirectionForward",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 设置 方向 前进"
+  },
+  {
+   "name": "ReplaySetLastEventText",
+   "cat": "Replay",
+   "desc": "Value = Text",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 文本"
+  },
+  {
+   "name": "ReplaySetLastEventTextCamera",
+   "cat": "Replay",
+   "desc": "Changes the text of the specified angle (1-4), example: 3,angle3text Value = Camera,Text",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改指定机位角度（1-4）的文本，示例：3,angle3text 数值 = 机位,文本"
+  },
+  {
+   "name": "ReplaySetSelectedEventText",
+   "cat": "Replay",
+   "desc": "Value = Text",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数值 = 文本"
+  },
+  {
+   "name": "ReplaySetSelectedEventTextCamera",
+   "cat": "Replay",
+   "desc": "Changes the text of the specified angle (1-4), example: 3,angle3text Value = Camera,Text",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "更改指定机位角度（1-4）的文本，示例：3,angle3text 数值 = 机位,文本"
+  },
+  {
+   "name": "ReplaySetSpeed",
+   "cat": "Replay",
+   "desc": "See SetRateSlowMotion Value = Speed 0-1",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "参见 SetRateSlowMotion 数值 = 速度 0-1"
+  },
+  {
+   "name": "ReplaySetTimecode",
+   "cat": "Replay",
+   "desc": "Set position to Timecode in format yyyy-MM-ddTHH:mm:ss.fff Value = Timecode",
+   "params": "Value,Channel",
+   "params_cn": "数值、声道",
+   "desc_cn": "将位置设置为时间码，格式为 yyyy-MM-ddTHH:mm:ss.fff 数值 = 时间码"
+  },
+  {
+   "name": "ReplayShowHide",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 显示 隐藏"
+  },
+  {
+   "name": "ReplayStartRecording",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 开始 录制"
+  },
+  {
+   "name": "ReplayStartStopRecording",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 开始 停止 录制"
+  },
+  {
+   "name": "ReplayStopEvents",
+   "cat": "Replay",
+   "desc": "",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "即时回放 停止 事件"
+  },
+  {
+   "name": "ReplayStopRecording",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 停止 录制"
+  },
+  {
+   "name": "ReplaySwapChannels",
+   "cat": "Replay",
+   "desc": "Swap A to B and vice versa, includes angles and playback status.",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "将 A 与 B 互换，反之亦然，包括机位角度和播放状态。"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera1",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 1"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera2",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 2"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera3",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 3"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera4",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 4"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera5",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 5"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera6",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 6"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera7",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 7"
+  },
+  {
+   "name": "ReplayToggleLastEventCamera8",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 最后一个 事件 机位 8"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera1",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 1"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera2",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 2"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera3",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 3"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera4",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 4"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera5",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 5"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera6",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 6"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera7",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 7"
+  },
+  {
+   "name": "ReplayToggleSelectedEventCamera8",
+   "cat": "Replay",
+   "desc": "",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "即时回放 切换 已选 事件 机位 8"
+  },
+  {
+   "name": "ReplayUpdateSelectedInPoint",
+   "cat": "Replay",
+   "desc": "Update In point of Selected Event to current Position.",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "将已选事件的入点更新为当前位置。"
+  },
+  {
+   "name": "ReplayUpdateSelectedOutPoint",
+   "cat": "Replay",
+   "desc": "Update Mark Out point of Selected Event to current Position.",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "将已选事件的标记出点更新为当前位置。"
+  },
+  {
+   "name": "ReplayUpdateSelectedSpeed",
+   "cat": "Replay",
+   "desc": "Update Selected Event to use Current Speed.",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "更新已选事件以使用当前速度。"
+  },
+  {
+   "name": "ReplayUpdateSelectedSpeedDefault",
+   "cat": "Replay",
+   "desc": "Update Selected Event to use Default Speed.",
+   "params": "Channel",
+   "params_cn": "声道",
+   "desc_cn": "更新已选事件以使用默认速度。"
+  },
+  {
+   "name": "NDICommand",
+   "cat": "NDI",
+   "desc": "Send specified command to NDI source Value = Command",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "向 NDI 源发送指定命令 数值 = 命令"
+  },
+  {
+   "name": "NDISelectSourceByIndex",
+   "cat": "NDI",
+   "desc": "Value = Index 0-100",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 序号 0-100"
+  },
+  {
+   "name": "NDISelectSourceByName",
+   "cat": "NDI",
+   "desc": "Value = Name",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 名称"
+  },
+  {
+   "name": "NDIStartRecording",
+   "cat": "NDI",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "NDI 开始 录制"
+  },
+  {
+   "name": "NDIStopRecording",
+   "cat": "NDI",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "NDI 停止 录制"
+  },
+  {
+   "name": "PTZCreateVirtualInput",
+   "cat": "PTZ",
+   "desc": "Creates a PTZ Virtual Input with the current Position",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "使用当前位置创建云台虚拟输入"
+  },
+  {
+   "name": "PTZFocusAuto",
+   "cat": "PTZ",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "云台 对焦 自动"
+  },
+  {
+   "name": "PTZFocusFar",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZFocusManual",
+   "cat": "PTZ",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "云台 对焦 手动"
+  },
+  {
+   "name": "PTZFocusNear",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZFocusStop",
+   "cat": "PTZ",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "云台 对焦 停止"
+  },
+  {
+   "name": "PTZHome",
+   "cat": "PTZ",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "云台 归位"
+  },
+  {
+   "name": "PTZMoveDown",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveDownLeft",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveDownRight",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveLeft",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveRight",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveStop",
+   "cat": "PTZ",
+   "desc": "Stop all PTZ movement",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "停止所有云台运动"
+  },
+  {
+   "name": "PTZMoveToVirtualInputPosition",
+   "cat": "PTZ",
+   "desc": "Moves to the Position of the PTZ Virtual Input without selecting it into Preview",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "移动到云台虚拟输入的位置，但不将其选入预览"
+  },
+  {
+   "name": "PTZMoveToVirtualInputPositionByIndex",
+   "cat": "PTZ",
+   "desc": "Moves to the Position of the PTZ Virtual Input associated with this Input. Index is first Input found starting from 0 Value = Index 0-100",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "移动到与此输入关联的云台虚拟输入的位置。序号为从 0 开始找到的第一个输入 数值 = 序号 0-100"
+  },
+  {
+   "name": "PTZMoveUp",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveUpLeft",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZMoveUpRight",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZUpdateVirtualInput",
+   "cat": "PTZ",
+   "desc": "Updates selected PTZ Virtual Input with current Position",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "使用当前位置更新已选云台虚拟输入"
+  },
+  {
+   "name": "PTZZoomIn",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZZoomOut",
+   "cat": "PTZ",
+   "desc": "Value = Speed 0-1",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "数值 = 速度 0-1"
+  },
+  {
+   "name": "PTZZoomStop",
+   "cat": "PTZ",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "云台 缩放 停止"
+  },
+  {
+   "name": "LastPreset",
+   "cat": "Preset",
+   "desc": "Load the last preset.",
+   "params": "None",
+   "params_cn": "无",
+   "desc_cn": "加载上一个预设。"
+  },
+  {
+   "name": "OpenPreset",
+   "cat": "Preset",
+   "desc": "Load preset from the specified Filename. Value = Filename",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "从指定文件名加载预设。数值 = 文件名"
+  },
+  {
+   "name": "SavePreset",
+   "cat": "Preset",
+   "desc": "Save preset to the specified Filename. Value = Filename",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "将预设保存到指定文件名。数值 = 文件名"
+  },
+  {
+   "name": "DataSourceAutoNextOff",
+   "cat": "DataSources",
+   "desc": "Name of the Data Source, Table Name (optional) eg 'Excel/CSV,Sheet1' Value = Name,Table",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称、表名称（可选），例如 'Excel/CSV,Sheet1' 数值 = 名称,表"
+  },
+  {
+   "name": "DataSourceAutoNextOn",
+   "cat": "DataSources",
+   "desc": "Name of the Data Source, Table Name (optional) eg 'Excel/CSV,Sheet1' Value = Name,Table",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称、表名称（可选），例如 'Excel/CSV,Sheet1' 数值 = 名称,表"
+  },
+  {
+   "name": "DataSourceAutoNextOnOff",
+   "cat": "DataSources",
+   "desc": "Name of the Data Source, Table Name (optional) eg 'Excel/CSV,Sheet1' Value = Name,Table",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称、表名称（可选），例如 'Excel/CSV,Sheet1' 数值 = 名称,表"
+  },
+  {
+   "name": "DataSourceNextRow",
+   "cat": "DataSources",
+   "desc": "Name of the Data Source and Table Name (optional) eg 'Excel/CSV,Sheet1' Value = Name,Table",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称和表名称（可选），例如 'Excel/CSV,Sheet1' 数值 = 名称,表"
+  },
+  {
+   "name": "DataSourcePause",
+   "cat": "DataSources",
+   "desc": "Name of Data Source eg 'Excel/CSV' Value = Name",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称，例如 'Excel/CSV' 数值 = 名称"
+  },
+  {
+   "name": "DataSourcePlay",
+   "cat": "DataSources",
+   "desc": "Name of Data Source eg 'Excel/CSV' Value = Name",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称，例如 'Excel/CSV' 数值 = 名称"
+  },
+  {
+   "name": "DataSourcePlayPause",
+   "cat": "DataSources",
+   "desc": "Name of Data Source eg 'Excel/CSV' Value = Name",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称，例如 'Excel/CSV' 数值 = 名称"
+  },
+  {
+   "name": "DataSourcePreviousRow",
+   "cat": "DataSources",
+   "desc": "Name of the Data Source and Table Name (optional) eg 'Excel/CSV,Sheet1' Value = Name,Table",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称和表名称（可选），例如 'Excel/CSV,Sheet1' 数值 = 名称,表"
+  },
+  {
+   "name": "DataSourceSelectRow",
+   "cat": "DataSources",
+   "desc": "Name of the Data Source, Table Name (optional) and Row Index starting from 0 eg 'Excel/CSV,Sheet1,5' Value = Name,Table,Index",
+   "params": "Value",
+   "params_cn": "数值",
+   "desc_cn": "数据源名称、表名称（可选）以及从 0 开始的行序号，例如 'Excel/CSV,Sheet1,5' 数值 = 名称,表,序号"
+  },
+  {
+   "name": "BrowserBack",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 后退"
+  },
+  {
+   "name": "BrowserForward",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 前进"
+  },
+  {
+   "name": "BrowserKeyboardDisabled",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 键盘 禁用"
+  },
+  {
+   "name": "BrowserKeyboardEnabled",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 键盘 启用"
+  },
+  {
+   "name": "BrowserMouseDisabled",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 鼠标 禁用"
+  },
+  {
+   "name": "BrowserMouseEnabled",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 鼠标 启用"
+  },
+  {
+   "name": "BrowserNavigate",
+   "cat": "Browser",
+   "desc": "URL Value = URL",
+   "params": "Value,Input",
+   "params_cn": "数值、输入",
+   "desc_cn": "URL 数值 = URL"
+  },
+  {
+   "name": "BrowserReload",
+   "cat": "Browser",
+   "desc": "",
+   "params": "Input",
+   "params_cn": "输入",
+   "desc_cn": "浏览器 重新加载"
+  }
+ ],
+ "cn_source": "英文说明由 deepseek-flash 翻译；空说明按函数名直译；原 desc/params 保留"
+}
